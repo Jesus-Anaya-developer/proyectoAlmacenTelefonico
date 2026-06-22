@@ -1,0 +1,10 @@
+{
+    "agents": [
+        "codex"
+    ],
+    "cloud": true,
+    "guidelines": true,
+    "packages": [
+        "livewire/blaze"
+    ]
+}
